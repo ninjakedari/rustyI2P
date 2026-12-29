@@ -163,7 +163,7 @@ fn wait_for_upstream(port: u16) -> bool {
     io::stdout().flush().unwrap();
 
     for _ in 0..60 {
-        if TcpStream::connect(format!("127.0.0.7:{}", port)).is_ok() {
+        if TcpStream::connect(format!("127.0.0.1:{}", port)).is_ok() {
             println!(" {}", "Connected".green());
             return true;
         }

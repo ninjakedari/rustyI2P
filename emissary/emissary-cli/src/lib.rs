@@ -433,7 +433,7 @@ pub async fn run(mut arguments: Arguments) -> anyhow::Result<()> {
                 address_book_handle,
                 router_id,
                 shutdown_tx,
-            )
+            )?
         }
     }
 
